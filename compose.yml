@@ -1,0 +1,7 @@
+services:
+   img:
+     build: .
+     container_name: mycontainer
+     ports:
+       - 3000:3000
+
