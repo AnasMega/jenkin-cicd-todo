@@ -28,7 +28,7 @@ const nodemailer = require("nodemailer");
 // });
 app.get('/', (req, res) => {
   
-  res.status(200).json({ message: "success", data: "this is working Alhamduliaah !!" })
+  res.status(200).json({ message: "success", data: "this is working Alhamduliaah prod1!!" })
 })
 app.get('/test', (req, res) => {
   
