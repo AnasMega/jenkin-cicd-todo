@@ -26,6 +26,10 @@ const nodemailer = require("nodemailer");
 //     console.log("Server is ready to take our messages");
 //   }
 // });
+app.get('/', (req, res) => {
+  
+  res.status(200).json({ message: "success", data: "this is working Alhamduliaah" })
+})
 
 
 app.get('/test-email', async (req, res) => {
