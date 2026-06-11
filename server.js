@@ -39,6 +39,10 @@ app.get('/test-app', (req, res) => {
   res.status(200).json({ message: "success", data: "this is working Alhamduliaah !!" })
 })
 
+app.get('/anas', (req, res) => {
+  
+  res.status(200).json({ message: "success", data: "this is anas working Alhamduliaah prod1!!" })
+})
 
 
 // app.get('/test-email', async (req, res) => {
